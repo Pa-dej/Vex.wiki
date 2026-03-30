@@ -2,7 +2,7 @@
 
 Высокопроизводительный Rust‑прокси для Minecraft Java с кластеризацией, антиботом и нативными Rust‑плагинами.
 
-![crates.io](https://img.shields.io/crates/v/vex-proxy.svg) ![license](https://img.shields.io/badge/license-MIT%2FApache--2.0-blue.svg) ![rust](https://img.shields.io/crates/v/vex-proxy-sdk.svg)
+![crates.io](https://img.shields.io/crates/v/vex-proxy-sdk.svg) ![license](https://img.shields.io/badge/license-MIT%2FApache--2.0-blue.svg) ![rust](https://img.shields.io/badge/rust-1.75%2B-orange.svg)
 
 ## Бенчмарк (10 000 одновременных подключений)
 
