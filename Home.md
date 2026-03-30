@@ -2,8 +2,8 @@
 
 Choose your language:
 
-- [[Home-en|English documentation]]
-- [[Home-ru|Русская документация]]
+- [English documentation](Home-en)
+- [Русская документация](Home-ru)
 
 ## See also
 - [[Getting-Started-en]]
