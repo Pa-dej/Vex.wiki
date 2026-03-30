@@ -2,7 +2,7 @@
 
 High-performance Rust Minecraft Java proxy with built-in clustering, anti-bot, and native Rust plugins.
 
-![crates.io](https://img.shields.io/crates/v/vex-proxy.svg) ![license](https://img.shields.io/badge/license-MIT%2FApache--2.0-blue.svg) ![rust](https://img.shields.io/badge/rust-1.75%2B-orange.svg)
+![crates.io](https://img.shields.io/crates/v/vex-proxy-sdk.svg) ![license](https://img.shields.io/badge/license-MIT%2FApache--2.0-blue.svg) ![rust](https://img.shields.io/badge/rust-1.75%2B-orange.svg)
 
 ## Benchmark (10,000 concurrent connections)
 
